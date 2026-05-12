@@ -22,10 +22,10 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="index.html">Ballina</a></li>
-                    <li><a href="kerkesat.html">Kërkesat</a></li>
-                    <li><a href="ankesat.html" class="active">Ankesat</a></li>
-                    <li><a href="komunikimi.html" target="_blank" rel="noopener noreferrer">Komunikimi</a></li>
+                    <li><a href="index.php">Ballina</a></li>
+                    <li><a href="kerkesat.php">Kërkesat</a></li>
+                    <li><a href="ankesat.php" class="active">Ankesat</a></li>
+                    <li><a href="komunikimi.php" target="_blank" rel="noopener noreferrer">Komunikimi</a></li>
                 </ul>
             </nav>
             <div class="cta-group">
@@ -85,10 +85,8 @@
                 </div>
 
                 <div id="reportsArchive">
-                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem;">Arkiva Ime e Ankesave</h3>
-                    <div id="reportsList" class="list-container">
-                        <!-- Items injected here -->
-                    </div>
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem;">Arkiva e Ankesave</h3>
+                    <div id="reportsList" class="list-container"></div>
                 </div>
             </div>
 
@@ -102,7 +100,7 @@
         </div>
     </main>
 
-    <!-- Modal for "Shiko Plote" -->
+    <!-- Modal -->
     <div id="detailModal" class="modal">
         <div class="modal-content">
             <span class="close-modal">&times;</span>
@@ -110,7 +108,6 @@
             <h2 id="modalTitle" style="font-weight: 900; margin-bottom: 0.5rem;"></h2>
             <p id="modalDate" style="font-size: 0.75rem; color: #94a3b8; font-weight: 700; margin-bottom: 1.5rem;"></p>
             <div id="modalBody" style="background: #f8fafc; padding: 1.5rem; border-radius: 12px; font-style: italic; color: #334155; margin-bottom: 2rem; white-space: pre-wrap;"></div>
-            
             <div class="cta-group" style="justify-content: flex-end;">
                 <button id="downloadPdfBtn" class="btn btn-ghost">Shkarko PDF</button>
                 <button id="deleteReportBtn" class="btn btn-danger">Fshije</button>

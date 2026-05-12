@@ -22,17 +22,17 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="index.html">Ballina</a></li>
-                    <li><a href="kerkesat.html" class="active">Kërkesat</a></li>
-                    <li><a href="ankesat.html">Ankesat</a></li>
-                    <li><a href="komunikimi.html" target="_blank" rel="noopener noreferrer">Komunikimi</a></li>
+                    <li><a href="index.php">Ballina</a></li>
+                    <li><a href="kerkesat.php" class="active">Kërkesat</a></li>
+                    <li><a href="ankesat.php">Ankesat</a></li>
+                    <li><a href="komunikimi.php" target="_blank" rel="noopener noreferrer">Komunikimi</a></li>
                 </ul>
             </nav>
             <div class="cta-group">
                 <button class="theme-toggle" id="themeToggle" title="Ndrysho Temën">
                     <span id="themeIcon"></span>
                 </button>
-                <a href="ankesat.html" class="btn btn-danger uppercase">Dërgo Ankesë</a>
+                <a href="ankesat.php" class="btn btn-danger uppercase">Dërgo Ankesë</a>
             </div>
         </div>
     </header>
@@ -42,7 +42,7 @@
             <div style="display: flex; flex-direction: column; gap: 2rem;">
                 <div class="card">
                     <div style="margin-bottom: 2rem;">
-                        <span class="badge" style="background: #eff6ff; color: #2563eb; border-color: #dbeafe;">Ndërhyrje & Siguri Publike</span>
+                        <span class="badge" style="background: #eff6ff; color: #2563eb; border-color: #dbeafe;">Ndërhyrje &amp; Siguri Publike</span>
                         <h2 style="font-size: 2.25rem; font-weight: 900; margin-top: 1rem;">Kërkesë për Ndërhyrje</h2>
                         <p style="color: #64748b; margin-top: 0.5rem; font-weight: 500;">Dërgoni kërkesë për trajtim të zonës ku ka rrezik nga qentë endacak (vendndodhje, numri i përafërt dhe përshkrimi).</p>
                     </div>
@@ -95,10 +95,8 @@
                 </div>
 
                 <div id="reportsArchive">
-                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem;">Arkiva Ime e Kërkesave</h3>
-                    <div id="reportsList" class="list-container">
-                        <!-- Items injected here -->
-                    </div>
+                    <h3 style="font-size: 1.5rem; font-weight: 800; margin-bottom: 1.5rem;">Arkiva e Kërkesave</h3>
+                    <div id="reportsList" class="list-container"></div>
                 </div>
             </div>
 
@@ -112,7 +110,7 @@
         </div>
     </main>
 
-    <!-- Modal for "Shiko Plote" -->
+    <!-- Modal -->
     <div id="detailModal" class="modal">
         <div class="modal-content">
             <span class="close-modal">&times;</span>
@@ -120,7 +118,6 @@
             <h2 id="modalTitle" style="font-weight: 900; margin-bottom: 0.5rem;"></h2>
             <p id="modalDate" style="font-size: 0.75rem; color: #94a3b8; font-weight: 700; margin-bottom: 1.5rem;"></p>
             <div id="modalBody" style="background: #f8fafc; padding: 1.5rem; border-radius: 12px; font-style: italic; color: #334155; margin-bottom: 2rem; white-space: pre-wrap;"></div>
-            
             <div class="cta-group" style="justify-content: flex-end;">
                 <button id="downloadPdfBtn" class="btn btn-primary">Shkarko si PDF</button>
                 <button id="deleteReportBtn" class="btn btn-danger">Fshije</button>

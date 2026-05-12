@@ -49,17 +49,17 @@
             </div>
             <nav>
                 <ul>
-                    <li><a href="index.html" class="active">Ballina</a></li>
-                    <li><a href="kerkesat.html">Kërkesat</a></li>
-                    <li><a href="ankesat.html">Ankesat</a></li>
-                    <li><a href="komunikimi.html">Komunikimi</a></li>
+                    <li><a href="index.php" class="active">Ballina</a></li>
+                    <li><a href="kerkesat.php">Kërkesat</a></li>
+                    <li><a href="ankesat.php">Ankesat</a></li>
+                    <li><a href="komunikimi.php">Komunikimi</a></li>
                 </ul>
             </nav>
             <div class="cta-group">
                 <button class="theme-toggle" id="themeToggle" title="Ndrysho Temën">
                     <span id="themeIcon"></span>
                 </button>
-                <a href="kerkesat.html" class="btn btn-danger uppercase">Raporto Rastin</a>
+                <a href="kerkesat.php" class="btn btn-danger uppercase">Raporto Rastin</a>
             </div>
         </div>
     </header>
@@ -74,11 +74,10 @@
                 <h2>Raportim dhe Parandalim i Incidenteve</h2>
                 <p>Një iniciativë kombëtare për raportimin e rrezikut, orientimin e qytetarëve dhe uljen e incidenteve nga qentë endacak në çdo komunë të Kosovës.</p>
                 <div class="cta-group">
-                    <a href="kerkesat.html" class="btn btn-primary">Raporto Rastin</a>
+                    <a href="kerkesat.php" class="btn btn-primary">Raporto Rastin</a>
                     <a href="#si-funksionon" class="btn" style="background: transparent; color: white; border: 1px solid rgba(255,255,255,0.4);">Si funksionon?</a>
                 </div>
             </div>
-            <!-- Decorative circle -->
             <div style="position: absolute; right: -50px; bottom: -50px; width: 300px; height: 300px; background: rgba(255,255,255,0.1); border-radius: 50%; filter: blur(50px);"></div>
         </div>
 
@@ -100,7 +99,7 @@
                             <li><b>Dërgo kërkesën</b> dhe ruaje në arkivë për ta parë më vonë.</li>
                         </ol>
                         <div style="margin-top: 1rem;">
-                            <a href="kerkesat.html" class="btn btn-primary">Shko te Kërkesat</a>
+                            <a href="kerkesat.php" class="btn btn-primary">Shko te Kërkesat</a>
                         </div>
                     </div>
 
@@ -110,10 +109,10 @@
                             <li><b>Plotëso të njëjtat të dhëna</b> (komunë, datë, lokacion) me saktësi.</li>
                             <li><b>Përshkruaj neglizhencën</b>: çfarë është raportuar më herët dhe çfarë mungon të bëhet.</li>
                             <li><b>Dërgo ankesën</b> dhe ruaje në arkivë.</li>
-                            <li><b>Shkarko PDF</b> nga “Shiko Plotë” nëse të duhet si dëshmi.</li>
+                            <li><b>Shkarko PDF</b> nga "Shiko Plotë" nëse të duhet si dëshmi.</li>
                         </ol>
                         <div style="margin-top: 1rem;">
-                            <a href="ankesat.html" class="btn btn-danger">Shko te Ankesat</a>
+                            <a href="ankesat.php" class="btn btn-danger">Shko te Ankesat</a>
                         </div>
                     </div>
                 </div>
